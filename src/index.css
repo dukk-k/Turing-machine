@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+:root {
+  --color-canvas: #fefdfc;
+  --color-canvas-peach: #fff6f0;
+  --color-surface: #ffffff;
+  --color-primary: #e34432;
+  --color-primary-lip: #ffb399;
+  --color-link-blue: #0f66ae;
+  --color-coral: #ee6449;
+  --color-sage: #78a271;
+  --color-teal: #6b9fa0;
+  --color-orange: #e87600;
+  --color-tag-orange: #fdf0e4;
+  --color-tag-sage: #f0f6df;
+  --color-tag-sage-ink: #4c7a45;
+  --color-tint-mint: #ebf5f0;
+  --color-tint-peach: #ffefe5;
+  --color-tint-butter: #fff5db;
+  --color-surface-idle: #f9f7f6;
+  --color-fill-subtle: #f0efef;
+  --color-surface-play: #4a4743;
+  --color-hairline: #d8d7d6;
+  --color-hairline-soft: #e4e4e4;
+  --color-ink: #25221e;
+  --color-ink-muted: #6f6c69;
+
+  --font-display: 'Figtree', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: 'Zilla Slab', Georgia, serif;
+  --font-note: 'Shantell Sans', cursive;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+  }
+
+  section[id] {
+    scroll-margin-top: 96px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-sans-body {
+  font-family: var(--font-sans);
+}
+
+.font-quote {
+  font-family: var(--font-serif);
+  font-style: italic;
+}
+
+.font-note {
+  font-family: var(--font-note);
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+}
+
+/* Tactile 64px primary CTA with #ffb399 peach lip */
+.btn-primary-tactile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  height: 64px;
+  padding: 12px 28px;
+  border-radius: 15px;
+  background-color: var(--color-primary);
+  color: #ffffff;
+  font-family: var(--font-sans);
+  font-size: 18.5px;
+  font-weight: 600;
+  line-height: 25.9px;
+  letter-spacing: 0.19px;
+  box-shadow: 0 5px 0 0 var(--color-primary-lip);
+  transition: transform 0.14s ease, box-shadow 0.14s ease, background-color 0.14s ease;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn-primary-tactile:hover {
+  background-color: #d73b29;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 0 0 var(--color-primary-lip);
+}
+
+.btn-primary-tactile:active {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 0 var(--color-primary-lip);
+}
+
+/* Compact 39px primary CTA for header */
+.btn-primary-sm {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 39px;
+  padding: 9px 14px;
+  border-radius: 8px;
+  background-color: var(--color-primary);
+  color: #ffffff;
+  font-family: var(--font-sans);
+  font-size: 15.5px;
+  font-weight: 600;
+  line-height: 20.93px;
+  letter-spacing: 0.16px;
+  transition: background-color 0.15s ease, transform 0.12s ease;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-primary-sm:hover {
+  background-color: #d73b29;
+}
+
+.btn-primary-sm:active {
+  transform: translateY(1px);
+}
+
+/* White card with 1px hairline border and 10px corners */
+.card-hairline {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-hairline);
+  border-radius: 10px;
+  box-shadow: 0 1px 0 rgba(37, 34, 30, 0.04);
+}
