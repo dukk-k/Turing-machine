@@ -1,6 +1,7 @@
 import { Navbar } from './components/Navbar'
 import { Hero } from './components/Hero'
 import { ImportanceSection } from './components/ImportanceSection'
+import { VideoSection } from './components/VideoSection'
 import { SimulatorSection } from './components/SimulatorSection'
 import { DecidabilitySection } from './components/DecidabilitySection'
 import { TuringTestSection } from './components/TuringTestSection'
@@ -13,6 +14,7 @@ export default function App() {
       <main className="flex-1">
         <Hero />
         <ImportanceSection />
+        <VideoSection />
         <SimulatorSection />
         <DecidabilitySection />
         <TuringTestSection />

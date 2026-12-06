@@ -3,6 +3,7 @@ import { Menu, X } from 'lucide-react'
 
 const NAV_LINKS = [
   { label: 'Why It Matters', href: '#importance' },
+  { label: 'Video', href: '#video' },
   { label: 'Simulator', href: '#simulator' },
   { label: 'Decidability', href: '#decidability' },
   { label: 'Turing Test', href: '#turing-test' },
