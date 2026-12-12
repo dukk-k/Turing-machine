@@ -215,7 +215,7 @@ export function ApplicationsPage() {
             className="text-[38px] sm:text-[50px] font-semibold leading-[1.14] tracking-[-0.5px] text-[#25221e] max-w-[840px] mb-5"
             style={{ fontFamily: "'Figtree', sans-serif" }}
           >
-            Pemanfaatan Teori Bahasa Formal &amp; Automata
+            Real-World Applications of Formal Languages &amp; Automata
           </h1>
           <p className="text-[19px] sm:text-[20.5px] leading-[1.6] text-[#6f6c69] max-w-[780px]">
             Formal languages and automata are not just blackboard math. They power the

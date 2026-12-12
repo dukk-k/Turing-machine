@@ -571,12 +571,12 @@ export function ContextFreePage() {
         </div>
       </section>
 
-      {/* Mesin Logika: Pushdown Automaton (PDA) + Interactive Simulator */}
+      {/* Logic Machine: Pushdown Automaton (PDA) + Interactive Simulator */}
       <section className="py-16 px-4 sm:px-6 border-t border-[#e4e4e4]">
         <div className="max-w-[1088px] mx-auto">
           <div className="max-w-[740px] mb-8">
             <p className="text-[17px] font-bold tracking-[0.17px] text-[#6b9fa0] mb-2">
-              Mesin Logika · Pushdown Automaton (PDA)
+              Logic Machine · Pushdown Automaton (PDA)
             </p>
             <h2
               className="text-[30px] sm:text-[36px] font-semibold leading-[1.25] tracking-[-0.19px] text-[#25221e] mb-3"
